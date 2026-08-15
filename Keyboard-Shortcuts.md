@@ -55,7 +55,7 @@ The settings sidebar in the new UI also responds to `ArrowUp` / `ArrowDown` to m
 
 ## Related
 
-- [[Home|GodotHub Wiki]]
+- [[Home]]
 - [[Getting Started]]
 - [[Settings Reference]]
 - [[FAQ / Troubleshooting]]
