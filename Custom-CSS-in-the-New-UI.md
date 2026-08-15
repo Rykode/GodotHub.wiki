@@ -1,5 +1,3 @@
-# Custom CSS in the New UI
-
 GodotHub lets you inject your own CSS into the interface. You can restyle colors, spacing, fonts, corner radii, or even individual components, going beyond what the built-in settings can express. This page covers where the feature lives, how it works, which CSS variables and selectors you can use, and a few ready-to-paste recipes.
 
 ---
