@@ -15,15 +15,13 @@ Global shortcuts are handled by GodotHub itself, so they work from anywhere in t
 
 > The command palette key (`P` by default) can be changed in Settings under Display. `Ctrl/Cmd + N` and `Ctrl/Cmd + ,` are ignored while you're typing in an input so they don't interfere with your text.
 
-## A note on the new UI
-
-These global shortcuts are wired into the classic UI. The new UI is still being brought up to parity, so a few of them may not respond yet. Everything else (closing overlays with `Escape`, arrow-key navigation in menus, and so on) works in both.
+> These shortcuts are active in both the classic and the new UI. The new UI's command palette covers navigation, projects, engines, templates, settings, and bug reporting; the classic palette additionally includes workspace and shortcuts commands.
 
 ---
 
 ## Command Palette
 
-Press `Ctrl/Cmd + P` (or your custom key) to open the command palette. It lets you search and jump to any view, plus run common actions like creating a project, opening settings, or minimizing to tray. Type to filter, use the arrow keys to pick a result, and press `Enter` to run it.
+Press `Ctrl/Cmd + P` (or your custom key) to open the command palette. It lets you search and jump to any view, plus run common actions like creating a project, importing, scanning, or reporting a bug. Type to filter, use the arrow keys to pick a result, and press `Enter` to run it.
 
 ---
 
