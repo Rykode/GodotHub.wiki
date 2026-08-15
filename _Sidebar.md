@@ -11,7 +11,6 @@
 ---
 
 **Community**
-
 - [Discord](https://discord.com/invite/nA7dus32Yv/)
 - [Patreon](https://patreon.com/TheRyko)
 - [Report an issue](https://github.com/RykoTheDev/godothub/issues)
