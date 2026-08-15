@@ -1,6 +1,6 @@
 # GodotHub Wiki
 
-- [[Home|GodotHub Wiki]]
+- [[wiki]]
 - **Guides**
   - [[Custom CSS in the New UI]]
 - **Planned pages**
