@@ -150,7 +150,7 @@ Power-user settings: API tokens, data, updates, and app-level controls.
 
 ## Related
 
-- [[Home|GodotHub Wiki]]
+- [[Home]]
 - [[Getting Started]]
 - [[Keyboard Shortcuts]]
 - [[Custom CSS in the New UI]]
