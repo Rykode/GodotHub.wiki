@@ -1,13 +1,11 @@
 # GodotHub Wiki
 
 - **Guides**
+  - [[Getting Started]]
   - [[Custom CSS in the New UI]]
-- **Planned pages**
-  - Getting Started
-  - Keyboard Shortcuts
-  - Settings Reference
-  - FAQ / Troubleshooting
-
+  - [[Keyboard Shortcuts]]
+  - [[Settings Reference]]
+  - [[FAQ / Troubleshooting]]
 ---
 
 **Community**
