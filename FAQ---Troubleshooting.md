@@ -99,7 +99,7 @@ No. "Close application on project open" is a setting under **Settings → Behavi
 
 ## Related
 
-- [[Home|GodotHub Wiki]]
+- [[Home|]]
 - [[Getting Started]]
 - [[Settings Reference]]
 - [[Keyboard Shortcuts]]
