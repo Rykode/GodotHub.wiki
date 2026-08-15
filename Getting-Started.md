@@ -87,13 +87,13 @@ You can reopen the wizard anytime from **Settings → Advanced → Run Setup Wiz
 - **Templates**: save any project as a template and start new projects from it.
 - **Asset Store**: install assets from the old Asset Library or the new Asset Store straight into a project or template.
 - **Git**: clone, commit, push, and manage branches for any project from inside the app.
-- **Appearance**: switch to the [[Custom CSS in the New UI|Custom CSS]] page when you want to restyle things the built-in settings can't.
+- **Appearance**: switch to the [[Custom CSS in the New UI]] page when you want to restyle things the built-in settings can't.
 
 ---
 
 ## Related
 
-- [[Home|GodotHub Wiki]]
+- [[Home|]]
 - [[Custom CSS in the New UI]]
 - [[Settings Reference]]
 - [[FAQ / Troubleshooting]]
